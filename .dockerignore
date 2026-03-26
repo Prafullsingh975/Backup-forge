@@ -1,0 +1,4 @@
+aws
+.env
+awscliv2.zip
+sequential_backup.sh
